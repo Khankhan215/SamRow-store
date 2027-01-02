@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#070b16">
+  <meta name="description" content="SAMROW STORE — Your Apps. One Place. Discover a premium collection of useful apps, tools, games and utilities.">
+  <meta name="keywords" content="SAMROW STORE, app marketplace, Android apps, APK downloads, curated apps">
+  <meta name="author" content="SAMROW STORE">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SAMROW STORE — Your Apps. One Place.">
+  <meta property="og:description" content="A premium, mobile-first destination for discovering and downloading apps.">
+  <meta property="og:url" content="https://khankhan215.github.io/SamRow-store/">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://khankhan215.github.io/SamRow-store/">
+  <title>SAMROW STORE — Your Apps. One Place.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%23070b16'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-size='24' font-weight='700' fill='url(%23g)'%3ESR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-orb orb-one"></span>
+    <span class="ambient-orb orb-two"></span>
+    <span class="ambient-orb orb-three"></span>
+    <span class="ambient-grid"></span>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#" id="brandHome" aria-label="SAMROW STORE home">
+      <span class="brand-mark logo-mark" aria-hidden="true">SR<i></i></span>
+      <span class="brand-name">SAMROW <b>STORE</b></span>
+    </a>
+    <div class="top-actions">
+      <button class="icon-btn" id="refreshBtn" type="button" aria-label="Refresh apps" title="Refresh apps">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
+      </button>
+      <button class="icon-btn burger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="menuPanel" aria-label="Main navigation">
+    <a class="side-brand" href="#" id="brandSide" aria-label="SAMROW STORE home">
+      <span class="brand-mark logo-mark" aria-hidden="true">SR<i></i></span>
+      <span class="brand-name">SAMROW <b>STORE</b></span>
+    </a>
+    <div class="side-caption"><span>PREMIUM MARKETPLACE</span><span>SR / 26</span></div>
+    <p class="nav-label">Navigation</p>
+    <nav class="desktop-nav" aria-label="Primary">
+      <button class="nav-btn active" data-page="apps" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+        <span class="label">Discover</span><span class="nav-arrow">↗</span>
+      </button>
+      <button class="nav-btn" id="desktopOwnerBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        <span class="label">Owner login</span><span class="nav-arrow">↗</span>
+      </button>
+      <button class="nav-btn" data-page="about" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
+        <span class="label">About</span><span class="nav-arrow">↗</span>
+      </button>
+      <button class="nav-btn" data-page="privacy" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.7-7 10-4-1.3-7-5.5-7-10V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span class="label">Privacy</span><span class="nav-arrow">↗</span>
+      </button>
+      <button class="nav-btn" data-page="contact" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
+        <span class="label">Contact</span><span class="nav-arrow">↗</span>
+      </button>
+    </nav>
+    <div class="side-foot">
+      <div class="side-status"><span></span> Built for discovery</div>
+      <button class="nav-btn" id="desktopThemeBtn" type="button" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4a6.5 6.5 0 0 0 9.5 9.5z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <span class="label">Light mode</span><span class="nav-arrow">↗</span>
+      </button>
+      <button class="nav-btn hidden" id="desktopLogoutBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h7v16h-7"/><path d="M10 12h10"/><path d="m16 8 4 4-4 4"/></svg>
+        <span class="label">Logout</span><span class="nav-arrow">↗</span>
+      </button>
+    </div>
+  </aside>
+  <div class="menu-shade" id="menuShade"></div>
+
+  <div class="content-area">
+    <main class="container" id="mainContent" tabindex="-1">
+
+      <section class="hero" id="hero" aria-labelledby="heroTitle">
+        <div class="hero-content">
+          <div class="hero-kicker"><span class="pulse-dot"></span> PREMIUM APP MARKETPLACE <span class="hero-number">/ SR</span></div>
+          <h1 id="heroTitle">Your apps.<br><span class="gradient-text">One place.</span></h1>
+          <p class="hero-copy">Discover useful tools, games and utilities in a considered collection. Fast browsing, clear details and simple APK downloads — built for every screen.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary hero-cta" href="#appSection" id="exploreBtn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+              <span>Explore Apps</span><svg class="btn-icon-end" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <button class="btn btn-secondary hero-ghost" id="discoverBtn" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-2 5-4 2 2-5 4-2z"/></svg>
+              <span>Discover More</span>
+            </button>
+          </div>
+          <div class="hero-meta" aria-label="Marketplace benefits">
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>Real catalog</span>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.7-7 10-4-1.3-7-5.5-7-10V6l7-3z"/></svg>Secure access</span>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg>Android ready</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-glow"></div>
+          <div class="hero-panel">
+            <div class="panel-header"><span class="panel-label">SR / CATALOG 01</span><span class="live-badge"><i></i> MARKETPLACE</span></div>
+            <div class="panel-feature">
+              <span class="panel-app-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></span>
+              <div><strong>Everything in one place.</strong><span>Search, filter and discover</span></div>
+              <span class="panel-check">✓</span>
+            </div>
+            <div class="panel-row"><span>Curated collection</span><strong>01</strong></div>
+            <div class="panel-row"><span>Clear app details</span><strong>02</strong></div>
+            <div class="panel-row"><span>Simple APK downloads</span><strong>03</strong></div>
+            <div class="panel-bottom"><span class="mini-progress"><i></i></span><span>ONE PLACE. ZERO NOISE.</span></div>
+          </div>
+          <div class="floating-card float-one"><span class="float-icon"><svg viewBox="0 0 24 24"><path d="M12 3v11"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span><div><strong>APK downloads</strong><span>Clear and direct</span></div></div>
+          <div class="floating-card float-two"><span class="float-icon"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/></svg></span><div><strong>Premium experience</strong><span>Thoughtful by design</span></div></div>
+        </div>
+        <div class="hero-scroll" aria-hidden="true"><span>SCROLL TO DISCOVER</span><i></i></div>
+      </section>
+
+      <section class="stats" id="stats" aria-label="Live catalog statistics">
+        <article class="stat reveal">
+          <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></span>
+          <div><strong id="totalApps" data-value="0">0</strong><span>Available apps</span></div><span class="stat-index">01</span>
+        </article>
+        <article class="stat reveal" style="--d:90ms">
+          <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span>
+          <div><strong id="totalDownloads" data-value="0">0</strong><span>Total downloads</span></div><span class="stat-index">02</span>
+        </article>
+        <article class="stat reveal" style="--d:180ms">
+          <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13 13 20l-9-9V4h7l9 9z"/><circle cx="8.5" cy="8.5" r="1"/></svg></span>
+          <div><strong id="totalCategories" data-value="0">0</strong><span>Categories</span></div><span class="stat-index">03</span>
+        </article>
+      </section>
+      <p class="stats-note reveal">Live numbers from your Firestore catalog — no demo data.</p>
+
+      <section class="page" id="appsPage">
+        <section class="section-heading reveal" id="appSection">
+          <div>
+            <p class="eyebrow">THE COLLECTION <span class="section-line"></span></p>
+            <h2>Find your next <span class="gradient-text">favorite.</span></h2>
+            <p class="section-copy"><span id="appCount">0 Apps</span> · handpicked for you</p>
+          </div>
+          <div class="collection-tools">
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+              <label class="sr-only" for="searchInput">Search apps</label>
+              <input id="searchInput" type="search" placeholder="Search apps..." autocomplete="off">
+              <button class="icon-btn clear-search hidden" id="clearSearchBtn" type="button" aria-label="Clear search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+            </div>
+            <label class="sort-wrap" for="sortSelect"><span>Sort</span><select id="sortSelect" aria-label="Sort apps"><option value="featured">Featured</option><option value="name-asc">Name A–Z</option><option value="name-desc">Name Z–A</option><option value="downloads">Most downloaded</option><option value="newest">Newest</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></label>
+          </div>
+        </section>
+
+        <div class="category-bar reveal" id="categoryBar" style="--d:60ms">
+          <button class="category-chip active" data-category="All" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span>All apps</span></button>
+        </div>
+
+        <div class="loading-state" id="loadingState">
+          <div class="loader-logo"><span>SR</span><i></i></div>
+          <h3>Loading your collection<span class="loading-dots">...</span></h3>
+          <p>Connecting to the live catalog</p>
+          <div class="skeleton-grid">
+            <div class="skeleton-card"><div class="skeleton-top"><i></i><span></span></div><div class="skeleton-line"></div><div class="skeleton-button"></div></div>
+            <div class="skeleton-card"><div class="skeleton-top"><i></i><span></span></div><div class="skeleton-line"></div><div class="skeleton-button"></div></div>
+          </div>
+        </div>
+
+        <div class="error-state hidden" id="errorState">
+          <span class="state-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg></span>
+          <h3>Apps could not be loaded</h3>
+          <p id="errorMessage">Check your connection and try again.</p>
+          <button class="secondary-btn" id="retryBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg><span class="label">Try again</span></button>
+        </div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <span class="state-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span>
+          <h3 id="emptyStateTitle">No apps found</h3>
+          <p id="emptyStateMessage">Try another search or category.</p>
+          <button class="secondary-btn hidden" id="resetFiltersBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg><span class="label">Reset filters</span></button>
+        </div>
+
+        <div class="app-grid" id="appList"></div>
+      </section>
+
+      <section class="page hidden" id="ownerPage" aria-labelledby="ownerTitle">
+        <div class="owner-hero reveal">
+          <div><p class="eyebrow">PRIVATE WORKSPACE</p><h2 id="ownerTitle">Owner <span class="gradient-text">dashboard</span></h2><p class="muted">Manage your real app catalog, details and download statistics.</p></div>
+          <button class="secondary-btn hidden" id="dashboardLogoutBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h7v16h-7"/><path d="M10 12h10"/><path d="m16 8 4 4-4 4"/></svg><span class="label">Logout</span></button>
+        </div>
+
+        <section class="login-panel hidden" id="loginPanel">
+          <div class="panel-heading"><div><p class="eyebrow">RESTRICTED ACCESS</p><h2>Owner login</h2><p class="muted">Only the authenticated website owner can manage apps.</p></div><span class="owner-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>SECURE</span></div>
+          <form id="loginForm">
+            <label><span>Email</span><input id="loginEmail" type="email" required autocomplete="username" placeholder="Owner email"></label>
+            <label><span>Password</span><input id="loginPassword" type="password" required autocomplete="current-password" placeholder="Password"></label>
+            <button class="primary-btn" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h7v16h-7"/><path d="M10 12h10"/><path d="m16 8 4 4-4 4"/></svg><span class="label">Login</span></button>
+            <p class="form-message" id="loginMessage" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="admin-panel hidden" id="adminPanel">
+          <div class="dashboard-stats" aria-label="Owner catalog statistics">
+            <div><span>Apps</span><strong id="ownerTotalApps">0</strong></div>
+            <div><span>Downloads</span><strong id="ownerTotalDownloads">0</strong></div>
+            <div><span>Categories</span><strong id="ownerCategories">0</strong></div>
+          </div>
+          <div class="panel-heading">
+            <div><p class="eyebrow">CATALOG MANAGER</p><h2 id="formTitle">Add New App</h2><p class="muted">Add or edit real app information. Downloads update automatically.</p></div>
+            <span class="owner-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.7-7 10-4-1.3-7-5.5-7-10V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>OWNER</span>
+          </div>
+          <form id="appForm">
+            <div class="form-grid">
+              <label><span>App name</span><input id="appName" required maxlength="70" placeholder="App name"></label>
+              <label><span>Version</span><input id="appVersion" maxlength="30" placeholder="1.0.0"></label>
+              <label><span>App size</span><input id="appSize" maxlength="30" placeholder="25 MB"></label>
+              <label><span>Category</span><input id="appCategory" maxlength="40" placeholder="Tools"></label>
+            </div>
+            <label><span>Description</span><textarea id="appDescription" rows="3" maxlength="700" placeholder="Write a short app description..."></textarea></label>
+            <label><span>APK download link</span><input id="appLink" type="url" required placeholder="Google Drive / direct APK link"></label>
+            <label><span>App icon image URL</span><input id="appIconUrl" type="url" placeholder="Paste a public Google Drive or image link"></label>
+            <div class="preview-row"><img id="iconPreview" class="icon-preview hidden" alt="App icon preview" loading="lazy" decoding="async"><span id="iconPreviewText" class="muted">Icon preview will appear here.</span></div>
+            <label><span>App screenshots (one image link per line)</span><textarea id="appScreenshotsUrls" rows="3" placeholder="Paste screenshot image links, one per line"></textarea></label>
+            <div id="screenshotPreview" class="screenshot-preview"></div>
+            <div class="form-actions"><button class="primary-btn" id="saveBtn" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="label">Add App</span></button><button class="secondary-btn hidden" id="cancelEdit" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="label">Cancel edit</span></button></div>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+          <div class="owner-catalog">
+            <div class="owner-catalog-heading"><h3>Catalog management</h3><span id="ownerListCount">0 apps</span></div>
+            <div class="owner-list" id="ownerList"></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="page hidden" id="detailsPage" aria-label="App details">
+        <button class="back-btn" id="backToApps" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg><span class="label">Back to collection</span></button>
+        <div id="detailsContent"></div>
+      </section>
+
+      <section class="page info-page hidden" id="aboutPage">
+        <p class="eyebrow reveal">WHO WE ARE</p>
+        <h2 class="reveal" style="--d:60ms">About <span class="gradient-text">SAMROW STORE</span></h2>
+        <p class="reveal" style="--d:120ms">SAMROW STORE is a premium app discovery and download destination. Browse the real catalog, inspect app details and screenshots, and download apps from their provided links.</p>
+        <div class="info-grid reveal" style="--d:180ms">
+          <div class="info-note"><span>Curated</span><p>A focused collection instead of endless noise.</p></div>
+          <div class="info-note"><span>Clear</span><p>Useful details, versions, sizes and categories.</p></div>
+          <div class="info-note"><span>Simple</span><p>Fast browsing and direct APK download actions.</p></div>
+        </div>
+        <p class="reveal" style="--d:240ms">For help or questions, contact: <a href="/cdn-cgi/l/email-protection#b8cad7cfd9d1d5d9d0d5d9dc89f8dfd5d9d1d496dbd7d5"><span class="__cf_email__" data-cfemail="fe8c91899f97939f96939f9acfbe99939f9792d09d9193">[email&#160;protected]</span></a></p>
+      </section>
+
+      <section class="page info-page hidden" id="privacyPage">
+        <p class="eyebrow reveal">YOUR PRIVACY</p>
+        <h2 class="reveal" style="--d:60ms">Privacy <span class="gradient-text">Policy</span></h2>
+        <p class="reveal" style="--d:120ms">SAMROW STORE displays app information and links supplied by the website owner. Downloads may be hosted by third-party services such as Google Drive.</p>
+        <p class="reveal" style="--d:180ms">Owner login uses Firebase Authentication. App information and download counts are stored in Firebase Firestore. Third-party services may apply their own privacy policies.</p>
+        <p class="reveal" style="--d:240ms">For privacy questions, contact <a href="/cdn-cgi/l/email-protection#a4d6cbd3c5cdc9c5ccc9c5c095e4c3c9c5cdc88ac7cbc9"><span class="__cf_email__" data-cfemail="45372a32242c28242d28242174052228242c296b262a28">[email&#160;protected]</span></a>.</p>
+      </section>
+
+      <section class="page info-page hidden" id="contactPage">
+        <p class="eyebrow reveal">GET IN TOUCH</p>
+        <h2 class="reveal" style="--d:60ms">Contact <span class="gradient-text">SAMROW</span></h2>
+        <p class="reveal" style="--d:120ms">Questions about an app, a download link or the marketplace? Reach out through the owner contact email below.</p>
+        <div class="contact-card reveal" style="--d:180ms">
+          <span class="state-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div><span>Email us</span><a href="/cdn-cgi/l/email-protection#7b09140c1a12161a13161a1f4a3b1c161a121755181416"><span class="__cf_email__" data-cfemail="17657860767e7a767f7a76732657707a767e7b3974787a">[email&#160;protected]</span></a></div>
+          <button class="secondary-btn" id="copyEmailBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span class="label">Copy email</span></button>
+        </div>
+        <p class="reveal" style="--d:240ms">For owner access, please use the secure Owner Login instead of sharing passwords here.</p>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <a class="footer-brand" href="#" id="footerHome" aria-label="SAMROW STORE home"><span class="footer-logo">SR</span><span>SAMROW <b>STORE</b></span></a>
+      <nav class="footer-nav" aria-label="Footer navigation"><a href="#aboutPage" data-page="about">About</a><a href="#privacyPage" data-page="privacy">Privacy</a><a href="#contactPage" data-page="contact">Contact</a></nav>
+      <span class="footer-copy">© <span id="year"></span> SAMROW STORE</span>
+      <a class="footer-contact" href="/cdn-cgi/l/email-protection#681a071f090105090005090c59280f05090104460b0705"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Contact us</a>
+    </footer>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript">JavaScript is required to browse the SAMROW STORE catalog.</div></noscript>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="script.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a73973a8187f478f',t:'MTc5ODg4OTYzNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a73973a8187f478f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
