@@ -1165,8 +1165,17 @@ window.addEventListener("resize", () => {
   }
 });
 
+/* ================= Contact links ================= */
+function initializeEmailLinks() {
+  $$("[data-email-link]").forEach(link => {
+    link.href = `mailto:${CONTACT_EMAIL}`;
+    if (link.hasAttribute("data-email-text")) link.textContent = CONTACT_EMAIL;
+  });
+}
+
 /* ================= Init ================= */
 $("year").textContent = new Date().getFullYear();
+initializeEmailLinks();
 showPage("apps", { scroll: false });
 observeReveals();
 updateStats();
